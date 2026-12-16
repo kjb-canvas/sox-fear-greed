@@ -103,7 +103,7 @@ footer{max-width:1060px; margin:28px auto 0; padding:20px 16px 0; border-top:1px
 </footer>
 
 <script>
-const SUMS = [{"key": "sox", "name": "SOX 반도체", "value": 16.0, "zone": "극단적 공포", "prev": 14.1, "date": "2026.12.15"}, {"key": "nasdaq", "name": "나스닥100", "value": 19.6, "zone": "극단적 공포", "prev": 21.6, "date": "2026.12.15"}, {"key": "spx", "name": "S&P500", "value": 12.6, "zone": "극단적 공포", "prev": 13.4, "date": "2026.12.15"}, {"key": "kospi", "name": "코스피", "value": 38.7, "zone": "공포", "prev": 39.2, "date": "2026.12.16"}, {"key": "kosdaq", "name": "코스닥", "value": 52.7, "zone": "중립", "prev": 50.5, "date": "2026.12.16"}];
+const SUMS = [{"key": "sox", "name": "SOX 반도체", "value": 16.0, "zone": "극단적 공포", "prev": 14.1, "date": "2026.12.15"}, {"key": "nasdaq", "name": "나스닥100", "value": 19.6, "zone": "극단적 공포", "prev": 21.6, "date": "2026.12.15"}, {"key": "spx", "name": "S&P500", "value": 12.6, "zone": "극단적 공포", "prev": 13.4, "date": "2026.12.15"}, {"key": "kospi", "name": "코스피", "value": 37.3, "zone": "공포", "prev": 39.2, "date": "2026.12.16"}, {"key": "kosdaq", "name": "코스닥", "value": 52.5, "zone": "중립", "prev": 50.5, "date": "2026.12.16"}];
 function zoneColor(v){
   const s = getComputedStyle(document.documentElement);
   if(v<25) return s.getPropertyValue("--fear-2");
